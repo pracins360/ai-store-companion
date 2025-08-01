@@ -1,0 +1,45 @@
+# 🛒 AI Store Companion
+
+Welcome to **AI Store Companion** – your digital partner for boosting store growth and online presence with intelligent automation and innovation.
+
+## 🌟 Key Features
+
+- 🤖 **AI-Powered Assistant**  
+  Get actionable insights and recommendations to grow your store.
+
+- 🌐 **Multilingual Support**  
+  Chatbot and resources available in English, Spanish, and Dutch.
+
+- 🚀 **Scalable Solutions**  
+  Designed for stores of all sizes and promoters worldwide.
+
+- 💡 **Daily Tips & Insights**  
+  Stay ahead with curated advice for store owners.
+
+- 📊 **Weekly Performance Reports**  
+  Track growth and optimize your strategies.
+
+- 🎁 **Loyalty Program (Coming Soon)**  
+  Exclusive modules and rewards for engaged users.
+
+## ⚡ Getting Started
+
+1. Clone the repository to your local machine.
+2. Explore the Jupyter Notebooks and scripts provided.
+3. Start leveraging AI to grow your store’s digital footprint!
+
+---
+
+### 👤 Branded Signature
+
+**Purcy Cicilia – PurCic Services – Entrepreneur – Innovator – Curaçao**  
+_Contact your promoter for more info (EN, ES, NL)_
+
+---
+
+## 📜 License
+
+This project is licensed under the [MIT License](LICENSE.md).  
+© Purcy Cicilia – PurCic Services
+
+**Note:** Commercial use of the **brand name**, **visual assets**, or **proprietary modules** (e.g. loyalty engine, promoter dashboard) requires explicit written permission.
